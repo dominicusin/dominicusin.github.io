@@ -184,7 +184,7 @@
     "concat-map": "^0.0.2",
     "convert-source-map": "^2.0.0",
     "create-jest": "^30.5.2",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "css-declaration-sorter": "^7.4.0",
     "css-select": "^7.0.0",
     "css-tree": "^3.2.1",
