@@ -36,7 +36,7 @@ jobs:
         # Budgets are ENFORCED (assertions in .lighthouserc.json use "error");
         # a regression fails this job (it does NOT rollback the live site — the
         # Pages deploy is a separate workflow).
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: './.lighthouserc.json'
           uploadArtifacts: true
