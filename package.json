@@ -206,7 +206,7 @@
     "dom-serializer": "^3.1.1",
     "domelementtype": "^3.0.0",
     "domhandler": "^6.0.1",
-    "domutils": "^4.0.2",
+    "domutils": "^4.1.0",
     "electron-to-chromium": "^1.5.408",
     "emittery": "^2.1.0",
     "emoji-regex": "^11.0.0",
