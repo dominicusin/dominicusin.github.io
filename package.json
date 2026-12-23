@@ -394,7 +394,7 @@
     "postcss-ordered-values": "^9.0.8",
     "postcss-reduce-initial": "^9.0.7",
     "postcss-reduce-transforms": "^9.0.4",
-    "postcss-selector-parser": "^7.1.5",
+    "postcss-selector-parser": "^7.1.8",
     "postcss-svgo": "^9.0.4",
     "postcss-unique-selectors": "^9.0.5",
     "postcss-value-parser": "^4.2.0",
